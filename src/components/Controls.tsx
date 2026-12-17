@@ -28,7 +28,7 @@ export function Controls({
   hasFile,
 }: ControlsProps) {
   return (
-    <div className="w-full lg:w-80 bg-white border-l border-gray-100 p-6 flex flex-col gap-8 shadow-sm overflow-y-auto">
+    <div className="w-full lg:w-80 bg-white border-l border-gray-100 p-6 flex flex-col gap-8 shadow-xs overflow-y-auto">
       <div className="flex items-center gap-2 pb-4 border-b border-gray-100">
         <Settings className="w-5 h-5 text-indigo-600" />
         <h2 className="font-semibold text-gray-900">Config</h2>
@@ -44,7 +44,7 @@ export function Controls({
               type="number"
               value={settings.width}
               onChange={(e) => updateSettings("width", Number(e.target.value))}
-              className="w-full px-3 py-2 bg-gray-50 border-gray-200 rounded-lg text-sm focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 transition-all outline-none"
+              className="w-full px-3 py-2 bg-gray-50 border-gray-200 rounded-lg text-sm focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 transition-all outline-hidden"
             />
           </div>
           <div className="space-y-1.5">
@@ -53,7 +53,7 @@ export function Controls({
               type="number"
               value={settings.height}
               onChange={(e) => updateSettings("height", Number(e.target.value))}
-              className="w-full px-3 py-2 bg-gray-50 border-gray-200 rounded-lg text-sm focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 transition-all outline-none"
+              className="w-full px-3 py-2 bg-gray-50 border-gray-200 rounded-lg text-sm focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 transition-all outline-hidden"
             />
           </div>
         </div>
@@ -97,7 +97,7 @@ export function Controls({
               onChange={(e) =>
                 updateSettings("backgroundColor", e.target.value)
               }
-              className="flex-1 px-3 py-2 bg-gray-50 border-gray-200 rounded-lg text-sm font-mono uppercase focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 transition-all outline-none"
+              className="flex-1 px-3 py-2 bg-gray-50 border-gray-200 rounded-lg text-sm font-mono uppercase focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 transition-all outline-hidden"
             />
           </div>
         </div>
@@ -157,7 +157,7 @@ export function Controls({
                   onChange={(e) =>
                     updateSettings("stickerColor", e.target.value)
                   }
-                  className="flex-1 px-3 py-1.5 bg-white border-gray-200 rounded-lg text-xs font-mono uppercase outline-none"
+                  className="flex-1 px-3 py-1.5 bg-white border-gray-200 rounded-lg text-xs font-mono uppercase outline-hidden"
                 />
               </div>
             </div>

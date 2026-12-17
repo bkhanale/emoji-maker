@@ -17,7 +17,7 @@ interface PreviewProps {
   settings: Settings;
   setFile: (file: File | null) => void;
   file: File | null;
-  canvasRef: React.RefObject<HTMLCanvasElement>;
+  canvasRef: React.RefObject<HTMLCanvasElement | null>;
 }
 
 export function Preview({ settings, setFile, file, canvasRef }: PreviewProps) {
@@ -205,7 +205,7 @@ export function Preview({ settings, setFile, file, canvasRef }: PreviewProps) {
         </div>
       ) : (
         <div
-          className="relative shadow-2xl rounded-sm overflow-hidden bg-white/50 backdrop-blur-sm border border-gray-200"
+          className="relative shadow-2xl rounded-xs overflow-hidden bg-white/50 backdrop-blur-xs border border-gray-200"
           style={{ maxWidth: "100%", maxHeight: "100%" }}
         >
           {/* We display the canvas logic here */}
@@ -233,7 +233,7 @@ export function Preview({ settings, setFile, file, canvasRef }: PreviewProps) {
               e.stopPropagation();
               setFile(null);
             }}
-            className="absolute top-4 right-4 p-2 bg-white/90 hover:bg-white text-gray-500 hover:text-red-500 rounded-lg shadow-sm border border-gray-200 transition-colors"
+            className="absolute top-4 right-4 p-2 bg-white/90 hover:bg-white text-gray-500 hover:text-red-500 rounded-lg shadow-xs border border-gray-200 transition-colors"
           >
             <svg
               xmlns="http://www.w3.org/2000/svg"
